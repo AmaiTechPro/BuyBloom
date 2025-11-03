@@ -1,0 +1,31 @@
+h1{
+ color: #ff0059;
+    font-size: 60px;
+    text-shadow: 8px 8px 8px green;
+
+}
+button {
+   background-color: darkorange;
+    color: white;
+    width: 150px;
+   padding: 20px;
+
+    margin-left: 60px;
+    margin-bottom: 30px;
+border-radius: 20px;
+}
+h2{
+    color: green;
+}
+img{
+  width: 400px;
+    height: 250px;
+
+    
+    
+    
+    
+}
+
+
+

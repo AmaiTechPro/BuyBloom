@@ -1,0 +1,191 @@
+#prem{
+text-shadow:2px 2px blue;
+text-align: center;
+font-size:60px;
+}
+#ops{
+
+text-align: center;
+font-size: 60px;
+
+
+}
+
+
+
+
+#heading1{
+color: blue;
+
+
+}
+#heading2{
+color: chartreuse;
+
+
+}
+
+.paragraph{
+ font-weight: 400;
+ font-style: italic;
+font-family: 'Courier New', Courier, monospace;
+
+}
+
+#VIP{
+background-color: chartreuse;
+display: flex;
+margin: 40px;
+padding: 30px;
+border-radius: 20px;
+
+}
+
+#VIP img{
+margin-right: 40px;
+border-radius: 500px;
+}
+
+#VIP:hover{
+background-color: blue;
+color: chartreuse;
+
+
+}
+
+#Shipping{
+display: flex;
+margin: 40px;
+background-color: chartreuse;
+
+}
+
+#myparagraph{
+margin: 40px;
+
+}
+
+
+
+
+#Economy{
+
+
+    width: 20px;
+}
+
+#menu{
+ display: flex;
+text-align: center;
+    background-color: chartreuse;
+padding: 5px;
+
+
+
+}
+
+.nom{
+margin-left: 10%;
+
+}
+
+
+#vehicles{
+display: flex;
+justify-content: space-between;
+background-color: chartreuse;
+padding: 20px;
+}
+
+
+
+
+#servicemenu{
+background-color: chartreuse;
+
+    display: flex;
+}
+
+
+.sermenu{
+
+    margin-left: 15%;
+}
+
+#vehicles:hover{
+
+    background-color: blue;
+}
+
+#Shipping:hover{
+
+
+    background-color: blue;
+}
+
+#aboutmenu{
+
+display: flex;
+background-color: chartreuse;
+
+}
+.abomenu{
+
+margin-left: 10%;
+
+}
+
+#productmenu{
+display: flex;
+text-align: center;
+    background-color: chartreuse;
+}
+
+.promenu{
+margin-left: 10%;
+
+}
+
+#locationmenu{
+background-color: chartreuse;
+text-align: center;
+display: flex;
+
+}
+.locmenu{
+margin-left: 10%;
+
+}
+
+#locsite{
+text-shadow: 2px 2px blue;
+
+
+}
+
+.fast img{
+
+font-size: small;
+
+}
+
+
+img{
+font-size: small;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
